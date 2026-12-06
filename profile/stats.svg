@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Andrii Bodnar&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 39, Total Commits  : 5952, Total PRs: 1659, Total PRs Reviewed: 934, Total Issues: 710, Total Discussions Answered: 33, Contributed to (last year): 42</desc>
+        <desc id="descId">Total Stars Earned: 39, Total Commits  : 5979, Total PRs: 1669, Total PRs Reviewed: 967, Total Issues: 710, Total Discussions Answered: 33, Contributed to (last year): 42</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 49.216625309372496;
+        stroke-dashoffset: 49.21454022673261;
       }
     }
   
@@ -200,7 +200,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >934</text>
+      >967</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
